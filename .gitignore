@@ -1,0 +1,9 @@
+.env
+.venv
+
+# Python caching
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
